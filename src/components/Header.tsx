@@ -36,8 +36,8 @@ export default function Header() {
           ))}
           <div className="h-4 w-[1px] bg-white/20 mx-2" />
           <div className="flex items-center gap-4">
-            <a href="#" className="text-white/50 hover:text-white transition-colors"><Instagram size={16} /></a>
-            <a href="#" className="text-white/50 hover:text-white transition-colors"><Twitter size={16} /></a>
+            <a href="https://instagram.com/mpasque" className="text-white/50 hover:text-white transition-colors"><Instagram size={16} /></a>
+            <a href="https://x.com/mikepasque" className="text-white/50 hover:text-white transition-colors"><Twitter size={16} /></a>
           </div>
         </nav>
 
@@ -73,7 +73,7 @@ export default function Header() {
               <div className="flex items-center gap-6 pt-4 border-t border-white/10">
                 <a href="#" className="text-white/50 hover:text-white"><Instagram size={20} /></a>
                 <a href="#" className="text-white/50 hover:text-white"><Twitter size={20} /></a>
-                <a href="mailto:contact@mikepasque.com" className="text-white/50 hover:text-white"><Mail size={20} /></a>
+                <a href="mailto:mike@mikepasque.com" className="text-white/50 hover:text-white"><Mail size={20} /></a>
               </div>
             </nav>
           </motion.div>
