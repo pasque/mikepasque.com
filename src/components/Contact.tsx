@@ -26,7 +26,7 @@ export default function Contact() {
               </div>
               <div className="flex flex-col gap-1">
                 <span className="text-[10px] uppercase tracking-widest text-white/40">Email</span>
-                <span className="text-lg font-bold tracking-tight">contact@mikepasque.com</span>
+                <span className="text-lg font-bold tracking-tight">mike@mikepasque.com</span>
               </div>
             </div>
             <div className="flex items-center gap-6 group cursor-pointer">
@@ -35,7 +35,7 @@ export default function Contact() {
               </div>
               <div className="flex flex-col gap-1">
                 <span className="text-[10px] uppercase tracking-widest text-white/40">Location</span>
-                <span className="text-lg font-bold tracking-tight">United Kingdom</span>
+                <span className="text-lg font-bold tracking-tight">Colorado Springs, Colorado</span>
               </div>
             </div>
             <div className="flex items-center gap-6 group cursor-pointer">
@@ -44,7 +44,7 @@ export default function Contact() {
               </div>
               <div className="flex flex-col gap-1">
                 <span className="text-[10px] uppercase tracking-widest text-white/40">Social</span>
-                <span className="text-lg font-bold tracking-tight">@mikepasque_aviation</span>
+                <span className="text-lg font-bold tracking-tight">@mpasque</span>
               </div>
             </div>
           </div>
