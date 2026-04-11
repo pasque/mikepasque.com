@@ -25,9 +25,9 @@ export default function Footer() {
         </div>
 
         <div className="flex items-center gap-8">
-          <a href="#" className="text-white/40 hover:text-white transition-colors"><Instagram size={20} /></a>
-          <a href="#" className="text-white/40 hover:text-white transition-colors"><Twitter size={20} /></a>
-          <a href="mailto:contact@mikepasque.com" className="text-white/40 hover:text-white transition-colors"><Mail size={20} /></a>
+          <a href="https://instagram.com/mpasque" className="text-white/40 hover:text-white transition-colors"><Instagram size={20} /></a>
+          <a href="https://x.com/skyfod" className="text-white/40 hover:text-white transition-colors"><Twitter size={20} /></a>
+          <a href="mailto:mike@mikepasque.com" className="text-white/40 hover:text-white transition-colors"><Mail size={20} /></a>
         </div>
 
         <motion.button
