@@ -32,7 +32,7 @@ export default function About() {
           </h2>
           <div className="space-y-6 text-sm md:text-lg text-black/70 font-light leading-relaxed tracking-wide">
             <p>
-              Based in the United Kingdom, Mike Pasque is an aviation photographer dedicated to capturing the raw power and intricate beauty of flight. With over a decade of experience, Mike has traveled to airshows, tactical ranges, and remote airfields to document the world's most iconic aircraft.
+              Based in Colorado, Mike Pasque is an aviation photographer dedicated to capturing the raw power and intricate beauty of flight. With over a decade of experience, Mike has traveled to airshows, tactical ranges, and remote airfields to document the world's most iconic aircraft.
             </p>
             <p>
               His work focuses on the technical precision of modern military jets, the nostalgic charm of vintage warbirds, and the sheer scale of commercial aviation. Every photograph is a tribute to the engineers who built these machines and the pilots who fly them.
